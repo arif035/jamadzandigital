@@ -37,7 +37,7 @@ const G=[
 ["Khotbah Jum'at",[["khb","Khatib"],["khi","Imam"],["khm","Muadzin"],["kht","Tema khutbah"]]],
 ["Laporan kas",[["kTgl","Tanggal laporan"],["kSal","Saldo (Rp)"],["kIn","Pemasukan (Rp)"],["kOut","Pengeluaran (Rp)"]]],
 ["Waktu sholat",[["ih","Ihtiyati (menit)","n"],["clk","Penyesuaian jam (detik, + atau -)","n"],["hj","Koreksi tanggal Hijriah (hari)","n"],
- ...NM.map((x,i)=>["k"+i,"Koreksi "+x+" (menit)","n"]),["isy","Isyroq: menit setelah Terbit","n"],["isyd","Layar Isyroq (menit, 0 = mati)","n"]]],
+ ...NM.map((x,i)=>["k"+i,"Koreksi "+x+" (menit)","n"]).filter(f=>f[0]!="k3"),["isy","Isyroq: menit setelah Terbit","n"],["isyd","Layar Isyroq (menit, 0 = mati)","n"]]],
 ["Adzan & iqomah",[["snm","Mode suara","s",[["alert","Hanya notifikasi + alert"],["adzan","Putar suara adzan & iqomah"]]],["sa","Adzan aktif","s",P3],["si","Iqomah aktif","s",P3],["tone","Nada alert","s",P3],
  ["adz","Durasi layar adzan (menit)","n"],["solat","Durasi layar sholat gelap (menit)","n"],["himb","Layar himbauan shaf setelah iqomah (detik)","n"],["iq0","Iqomah Subuh (menit)","n"],["iq1","Iqomah Dzuhur (menit)","n"],["iq2","Iqomah Ashar (menit)","n"],["iq3","Iqomah Maghrib (menit)","n"],["iq4","Iqomah Isya (menit)","n"]]],
 ["Live YouTube",[["live","Live di layout 7 & 8 (1 = ya, 0 = tidak)","n"],["lmute","Bisukan suara live (1 = ya, 0 = tidak)","n"],["chan","ID channel YouTube"]]]];
